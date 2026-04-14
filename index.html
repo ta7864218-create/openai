@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grateful GPT – AI dengan Animasi Hidup</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <!-- Background animasi partikel -->
+  <div class="particles-bg" id="particles"></div>
+  
+  <div class="app-container">
+    <header>
+      <div class="logo-container">
+        <div class="pulse-ring"></div>
+        <div class="grateful-icon">🙏</div>
+      </div>
+      <h1 class="glowing-text">Grateful GPT</h1>
+      <p class="typing-animation">Answers any question – code, science, philosophy, daily life – with precision.</p>
+    </header>
+
+    <div class="chat-container" id="chatContainer">
+      <div class="message bot-message welcome floating">
+        👋 Halo! Saya Grateful GPT. Tanyakan apa saja – dari algoritma canggih hingga resep masakan. Saya akan merespon tanpa diam.
+      </div>
+    </div>
+
+    <div class="input-area">
+      <textarea id="userInput" placeholder="Ketik pertanyaan Anda di sini... (contoh: 'Buat fungsi Python untuk reverse linked list')" rows="3"></textarea>
+      <button id="sendBtn">
+        <span class="btn-text">Kirim</span>
+        <span class="btn-icon">➤</span>
+      </button>
+    </div>
+    <div class="status" id="status"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
